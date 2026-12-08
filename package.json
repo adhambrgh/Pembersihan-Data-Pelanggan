@@ -1,0 +1,11 @@
+{
+  "name": "customer-data-cleaner",
+  "version": "1.0.0",
+  "description": "Bersihkan data pelanggan dari CSV sebelum impor",
+  "type": "module",
+  "main": "src/cleaner.js",
+  "scripts": {
+    "start": "node src/index.js data.csv",
+    "test": "node --test"
+  }
+}
